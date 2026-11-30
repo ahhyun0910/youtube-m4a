@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YouTube → M4A</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <div class="icon" aria-hidden="true"><span></span></div>
+    <h1>YouTube <span>→</span> M4A</h1>
+    <p class="intro">유튜브 영상의 소리를 Apple Music에 넣을 수 있는 M4A로 저장하세요.</p>
+    <form>
+      <label for="video">유튜브 링크</label>
+      <input id="video" name="video" type="url" required placeholder="https://www.youtube.com/watch?v=…" autocomplete="off" spellcheck="false">
+      <button type="submit">M4A로 변환</button>
+      <p id="status" role="status" hidden></p>
+      <a id="download" hidden download>M4A 다운로드</a>
+    </form>
+    <p class="note">20분 이하의 영상에 사용할 수 있습니다. 직접 올렸거나 다운로드 허가를 받은 영상에 사용하세요.</p>
+  </main>
+</body>
+</html>
